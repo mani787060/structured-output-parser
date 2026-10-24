@@ -227,6 +227,3 @@ This project explores an important building block in Generative AI development: 
 
 By combining `ResponseSchema`, `StructuredOutputParser`, prompt engineering, and LCEL, developers can build more organized and maintainable LLM workflows. Understanding these fundamentals provides a useful foundation for developing applications such as document-processing systems, information-extraction pipelines, and AI-powered assistants.
 
-**Author:** [Mani Ratan](https://github.com/mani787060)
-
-**GitHub Repository:** [structured-output-parser](https://github.com/mani787060/structured-output-parser)
